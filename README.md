@@ -1,59 +1,58 @@
-<div align="center">
-<h1>🏋️ Aesthetic Bento Workout</h1>
-<p>A modern, responsive workout tracking application with a beautiful bento box style UI</p>
-</div>
+# Protocol Alpha
 
-## 🚀 Features
+A Swiss International Style workout tracking application. Minimal, brutalist, functional.
 
-- 🎨 Beautiful bento box style UI components
-- ⚡ Built with React 19 and Vite for optimal performance
-- 🎯 Track your workout progress in style
-- 📱 Fully responsive design
-- 🔄 Real-time updates
+## Design System
 
-## 🛠️ Tech Stack
+**Swiss International Style (International Typographic Style)**
+- Pure black & white palette with red accent (#FF3000) for functional signals only
+- No rounded corners — strictly rectangular geometry
+- Visible grid structure with 4px borders defining the layout
+- Inter typeface with extreme scale contrast
+- Grid pattern texture (24px) for visual depth
 
-- **Frontend**: React 19
-- **Styling**: CSS Modules
-- **Icons**: Lucide Icons
-- **Build Tool**: Vite
-- **Package Manager**: npm
+## Tech Stack
 
-## 🚀 Getting Started
+- React 19 + TypeScript
+- Tailwind CSS (via CDN)
+- Lucide Icons
+- Vite
 
-### Prerequisites
+## Getting Started
 
-- Node.js (v16 or later)
-- npm (v7 or later)
+```bash
+npm install
+npm run dev
+```
 
-### Installation
+Open http://localhost:5173
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/your-username/aesthetic-bento-workout.git
-   cd aesthetic-bento-workout
-   ```
-
-2. Install dependencies
-   ```bash
-   npm install
-   ```
-
-3. Start the development server
-   ```bash
-   npm run dev
-   ```
-
-4. Open [http://localhost:5173](http://localhost:5173) to view it in your browser
-
-## 🏗️ Building for Production
-
-To create a production build:
+## Build
 
 ```bash
 npm run build
 ```
 
-## 📝 License
+## Architecture
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+```
+src/
+  App.tsx          # Main layout, state management
+  constants.ts     # Workout data (single source of truth)
+  types.ts         # TypeScript interfaces
+  components/
+    BentoCard.tsx  # Workout day cards (memoized)
+    InfoBlock.tsx  # Info sections (memoized)
+```
+
+## Performance
+
+- React.memo on all components
+- useCallback for event handlers
+- CSS patterns via pseudo-elements (no images)
+- System font fallbacks
+- Minimal JS bundle (~67KB gzipped)
+
+## License
+
+MIT

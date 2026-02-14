@@ -3,33 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bento Workout Plan</title>
+    <title>Workout Protocol</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <style>
       body {
-        background-color: #050505;
-        font-family: 'Space Grotesk', sans-serif;
-        color: #e5e5e5;
+        background-color: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #000000;
       }
-      .font-mono {
-        font-family: 'Space Mono', monospace;
+      /* Swiss Grid Pattern */
+      .swiss-grid-pattern {
+        background-image: 
+          linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+      /* Swiss Noise Texture */
+      .swiss-noise {
+        position: relative;
+      }
+      .swiss-noise::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        opacity: 0.015;
+        pointer-events: none;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
       }
       /* Custom Scrollbar */
       ::-webkit-scrollbar {
         width: 8px;
       }
       ::-webkit-scrollbar-track {
-        background: #0a0a0a; 
+        background: #F2F2F2;
       }
       ::-webkit-scrollbar-thumb {
-        background: #333; 
-        border-radius: 4px;
+        background: #000000;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #555; 
+        background: #FF3000;
       }
     </style>
   <script type="importmap">

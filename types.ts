@@ -13,12 +13,10 @@ export interface WorkoutDay {
   subtitle?: string;
   exercises: Exercise[];
   extraContent?: string;
-  theme: 'purple' | 'blue' | 'pink' | 'green' | 'orange';
-  colSpan?: string; // Tailwind class for grid span
+  colSpan?: string;
 }
 
 export interface InfoSection {
   title: string;
   content: string[];
-  theme: 'gray' | 'red' | 'blue';
 }
