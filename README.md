@@ -1,15 +1,18 @@
 # Protocol Alpha
 
+![Preview](workout.png)
+
 A Swiss International Style workout tracking application. Minimal, brutalist, functional.
 
 ## Design System
 
 **Swiss International Style (International Typographic Style)**
+
 - Pure black & white palette with red accent (#FF3000) for functional signals only
 - No rounded corners — strictly rectangular geometry
-- Visible grid structure with 4px borders defining the layout
+- Visible grid structure with 2px black borders
 - Inter typeface with extreme scale contrast
-- Grid pattern texture (24px) for visual depth
+- Uppercase headings with tight tracking
 
 ## Tech Stack
 
@@ -25,7 +28,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+Open http://localhost:3000
 
 ## Build
 
@@ -36,7 +39,7 @@ npm run build
 ## Architecture
 
 ```
-src/
+/
   App.tsx          # Main layout, state management
   constants.ts     # Workout data (single source of truth)
   types.ts         # TypeScript interfaces
@@ -49,9 +52,8 @@ src/
 
 - React.memo on all components
 - useCallback for event handlers
-- CSS patterns via pseudo-elements (no images)
-- System font fallbacks
-- Minimal JS bundle (~67KB gzipped)
+- Minimal JS bundle (~66KB gzipped)
+- Auto-save to localStorage
 
 ## License
 
